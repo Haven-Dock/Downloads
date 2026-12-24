@@ -81,7 +81,7 @@ Tell us under [Issues](https://github.com/Haven-Dock/Downloads/issues). In Haven
 <summary>Check that your download is the right file</summary>
 
 1. Open the folder with the zip, click in the address bar, type `powershell` and press Enter.
-2. Type this, with the name of your file: `Get-FileHash .\Haven-0.12.1-win-x64.zip`
+2. Type this: `Get-FileHash .\Haven-*-win-x64.zip`
 3. Compare the number with the one in [SHA256SUMS.txt](https://github.com/Haven-Dock/Downloads/releases/latest/download/SHA256SUMS.txt). If it's different, delete the file and download it again.
 
 </details>
