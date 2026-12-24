@@ -12,7 +12,7 @@
 
 It takes about two minutes, and you don't need administrator rights.
 
-1. Open the [download page](https://github.com/Haven-Dock/Downloads/releases/latest) and click **Haven-…-win-x64.zip** under "Assets". Don't pick "Source code"; the program isn't in there.
+1. Open the [download page](https://github.com/Haven-Dock/Downloads/releases/latest) and click **Haven-…-win-x64.zip** under "Assets". You don't need the other files; Haven uses them to update itself.
 2. Right-click the zip and choose **Extract all**. Don't start anything from inside the zip.
 3. In the new folder, right-click **Install-Haven.ps1** and choose **Run with PowerShell**. On Windows 11 you may have to click "Show more options" first.
 4. Type **1** and press Enter. Haven is now in your Start menu and on your desktop.
@@ -65,22 +65,24 @@ Haven walks you through each of these.
 - Haven never sends mail and never deletes mail for good.
 - It only moves mail or marks it as read after you press a button for it, or turn on automatic clean up.
 - Passwords and calendar links are stored encrypted on your PC.
-- It connects to your own mailboxes and calendars, to a weather service if you choose a town, and to a sender's unsubscribe address when you press Unsubscribe.
+- It connects to your own mailboxes and calendars, to a weather service if you choose a town, to this page for new versions, and to a sender's unsubscribe address when you press Unsubscribe.
 
 ## New versions
 
-This version doesn't update itself yet. To get a new one, quit Haven with its icon near the clock, download the new zip and install it over the old one. Your to-dos, settings and mailboxes stay.
+Haven updates itself. It looks for a new version, checks that it really comes from the maker, and uses it the next time it starts. In **Settings > About** you can choose "Ask me first" or "Off".
+
+Sometimes a new version is too big for that, and Haven tells you. Then quit Haven with its icon near the clock, download the new zip and install it over the old one. Your to-dos, settings and mailboxes stay. Do the same if you have version 0.11 or older.
 
 ## Questions or problems
 
-Tell us under [Issues](https://github.com/Haven-Dock/Downloads/issues). In Haven, **Settings > Report a problem** makes a report you can paste there, and you see all of it first. Everyone can read Issues, so leave out names, mail addresses and passwords.
+Tell us under [Issues](https://github.com/Haven-Dock/Downloads/issues). In Haven, **Settings > Report a problem** fills in a report for you. You see all of it before you send it, and you need a free GitHub account. Everyone can read Issues, so leave out names, mail addresses and passwords.
 
 <details>
 <summary>Check that your download is the right file</summary>
 
 1. Open the folder with the zip, click in the address bar, type `powershell` and press Enter.
-2. Type this, with the name of your file: `Get-FileHash .\Haven-0.10.1-win-x64.zip`
-3. Compare the number with the one in [SHA256SUMS.txt](SHA256SUMS.txt). If it's different, delete the file and download it again.
+2. Type this, with the name of your file: `Get-FileHash .\Haven-0.12.1-win-x64.zip`
+3. Compare the number with the one in [SHA256SUMS.txt](https://github.com/Haven-Dock/Downloads/releases/latest/download/SHA256SUMS.txt). If it's different, delete the file and download it again.
 
 </details>
 
